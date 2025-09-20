@@ -1,0 +1,66 @@
+[
+    {
+        "nombre": "josselin johana pineda romero",
+        "correo": "josselin@gamil.com",
+        "contrasena": "$2y$10$534\/YYd87oTd0Rh6\/H8BF.9ypqZS1cz1gKaA9hRz3TO1uo0wD1uT6",
+        "telefono": "4343546",
+        "identidad": "0801199806292",
+        "intereses": [
+            "Muebles antiguos"
+        ],
+        "extras": {
+            "0": "1998-03-06",
+            "6": "https:\/\/www.google.es\/",
+            "9": "SMS",
+            "2": "Femenino"
+        }
+    },
+    {
+        "nombre": "Lalito Luis Piedra Balmaceda",
+        "correo": "lalito@gmail.com",
+        "contrasena": "$2y$10$\/p.ryy6jE4X9p10PNHlKFu3UdCe3Oran5gLtpenUq9F7sfKMhT0r.",
+        "telefono": "34544656",
+        "identidad": "0801199713457",
+        "intereses": [
+            "Joyería vintage"
+        ],
+        "extras": {
+            "3": "Principiante",
+            "4": "https:\/\/www.facebook.com\/",
+            "5": "23746255353",
+            "7": "soy un loco de las compras de joyeria vintage"
+        }
+    },
+    {
+        "nombre": "Oscar Orlando Cardenas Cerrato",
+        "correo": "Oscar@gmail.com",
+        "contrasena": "$2y$10$NRWcXhLRgHSNTY15gbTTgeaULYida.OdJvIgxmCWrDZPL\/NNRrxci",
+        "telefono": "4343546",
+        "identidad": "0801199806298",
+        "intereses": [
+            "Arte clásico"
+        ],
+        "extras": {
+            "6": "https:\/\/www.google.es\/",
+            "2": "Masculino",
+            "9": "App",
+            "8": "Ingles"
+        }
+    },
+    {
+        "nombre": "Claudia Veronica Romero Cerrato",
+        "correo": "veronita@gamil.com",
+        "contrasena": "$2y$10$JdZCZtACQojFNZdTM1dbkOGGNdAxuo.XVE5FVcmh7C1zarYi6hYFG",
+        "telefono": "600644",
+        "identidad": "1709197593847",
+        "intereses": [
+            "Joyería vintage"
+        ],
+        "extras": {
+            "3": "Intermedio",
+            "8": "Ingles, Español, Frances",
+            "4": "https:\/\/www.facebook.com\/",
+            "7": "hola"
+        }
+    }
+]

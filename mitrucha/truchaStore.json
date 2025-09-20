@@ -1,0 +1,54 @@
+{
+    "inventario": [
+        {
+            "codigo": "P001",
+            "descripcion": "Huevos",
+            "precio": 3,
+            "stock": 150
+        },
+        {
+            "codigo": "P002",
+            "descripcion": "Platanos",
+            "precio": 12,
+            "stock": 100
+        },
+        {
+            "codigo": "P003",
+            "descripcion": "Coca Cola 2 Lts",
+            "precio": 54,
+            "stock": 20
+        },
+        {
+            "codigo": "P004",
+            "descripcion": "Frijoles Fritos Naturas 12oz",
+            "precio": 35,
+            "stock": 100
+        }
+    ],
+    "ordenes": [
+        {
+            "codigo": "1748313951",
+            "nombreCliente": "Orlando",
+            "productos": [
+                {
+                    "codigo": "P002",
+                    "descripcion": "Platanos",
+                    "precio": 12,
+                    "stock": 100,
+                    "cantidad": 1,
+                    "subtotal": 12
+                },
+                {
+                    "codigo": "P002",
+                    "descripcion": "Platanos",
+                    "precio": 12,
+                    "stock": 100,
+                    "cantidad": 1,
+                    "subtotal": 12
+                }
+            ],
+            "total": 24,
+            "estado": "Abierto"
+        }
+    ]
+}

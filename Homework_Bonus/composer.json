@@ -1,0 +1,10 @@
+{
+    "require": { 
+        
+    },
+    "autoload": {
+        "psr-4": {
+            "Homework_Bonus\\": "src/"
+        }
+    }
+}
